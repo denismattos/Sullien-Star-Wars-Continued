@@ -9,14 +9,18 @@
         "settlerPopulation": 1,
         "baseUnitBuyCost": 200,
         "startPercent": 0,
-		"embarkDefense": 8,
-        "iconRGB": [60, 110, 240]
+        "embarkDefense": 8,
+        "iconRGB": [
+            60,
+            110,
+            240
+        ]
     },
-	{
+    {
         "name": "Level 2",
         "researchAgreementCost": 200,
         "startingSettlerCount": 1, // These values should not include the values given in Difficulties.json
-		"startingSettlerUnit": "Settler (Level 2)",
+        "startingSettlerUnit": "Settler (Level 2)",
         "startingWorkerCount": 0,
         "startingMilitaryUnitCount": 2,
         "startingMilitaryUnit": "Scout Trooper",
@@ -24,13 +28,17 @@
         "baseUnitBuyCost": 200,
         "embarkDefense": 12,
         "startPercent": 15,
-        "iconRGB": [255, 210, 0]
+        "iconRGB": [
+            255,
+            210,
+            0
+        ]
     },
-	{
+    {
         "name": "Level 3",
         "researchAgreementCost": 300,
         "startingSettlerCount": 1, // These values should not include the values given in Difficulties.json
-		"startingSettlerUnit": "Settler (Level 3)",
+        "startingSettlerUnit": "Settler (Level 3)",
         "startingWorkerCount": 0,
         "startingMilitaryUnitCount": 3,
         "startingMilitaryUnit": "Scout Trooper",
@@ -38,13 +46,17 @@
         "baseUnitBuyCost": 200,
         "embarkDefense": 17,
         "startPercent": 30,
-        "iconRGB": [0, 150, 0]
+        "iconRGB": [
+            0,
+            150,
+            0
+        ]
     },
-	{
+    {
         "name": "Level 4",
         "researchAgreementCost": 400,
         "startingSettlerCount": 1, // These values should not include the values given in Difficulties.json
-		"startingSettlerUnit": "Settler (Level 4)",
+        "startingSettlerUnit": "Settler (Level 4)",
         "startingWorkerCount": 0,
         "startingMilitaryUnitCount": 3,
         "startingMilitaryUnit": "Scout Trooper",
@@ -52,13 +64,17 @@
         "baseUnitBuyCost": 200,
         "embarkDefense": 23,
         "startPercent": 45,
-        "iconRGB": [220, 20, 60]
+        "iconRGB": [
+            220,
+            20,
+            60
+        ]
     },
-	{
+    {
         "name": "Level 5",
         "researchAgreementCost": 500,
         "startingSettlerCount": 1, // These values should not include the values given in Difficulties.json
-		"startingSettlerUnit": "Settler (Level 4)",
+        "startingSettlerUnit": "Settler (Level 4)",
         "startingWorkerCount": 0,
         "startingMilitaryUnitCount": 3,
         "startingMilitaryUnit": "Scout Trooper",
@@ -66,6 +82,10 @@
         "baseUnitBuyCost": 200,
         "embarkDefense": 26,
         "startPercent": 60,
-        "iconRGB": [255, 20, 47]
+        "iconRGB": [
+            255,
+            20,
+            47
+        ]
     }
 ]

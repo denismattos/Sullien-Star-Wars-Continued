@@ -6,15 +6,23 @@
 		"buildingCost": 10,
 		"wonderCost": 10,
 		"techs": [
-		    {
+			{
 				"name": "AI Mechanics",
 				"row": 1,
-				"uniques": ["Only available <after discovering [AI Mechanics]>","AI Exclusive"]
+				"uniques": [
+					"Only available <after discovering [AI Mechanics]>",
+					"AI Exclusive"
+				]
 			},
 			{
 				"name": "Center Base",
 				"row": 5,
-				"uniques": ["Starting tech","Enables conversion of city production to [Gold]","Enables Open Borders agreements","Enables embarkation for land units"]
+				"uniques": [
+					"Starting tech",
+					"Enables conversion of city production to [Gold]",
+					"Enables Open Borders agreements",
+					"Enables embarkation for land units"
+				]
 			}
 		]
 	},
@@ -28,17 +36,23 @@
 			{
 				"name": "Research",
 				"row": 2,
-				"prerequisites": ["Center Base"]
+				"prerequisites": [
+					"Center Base"
+				]
 			},
 			{
 				"name": "Expansion",
 				"row": 5,
-				"prerequisites": ["Center Base"]
+				"prerequisites": [
+					"Center Base"
+				]
 			},
 			{
 				"name": "Military",
 				"row": 8,
-				"prerequisites": ["Center Base"]
+				"prerequisites": [
+					"Center Base"
+				]
 			}
 		]
 	},
@@ -52,32 +66,44 @@
 			{
 				"name": "Organization",
 				"row": 1,
-				"prerequisites": ["Research"]
+				"prerequisites": [
+					"Research"
+				]
 			},
 			{
 				"name": "Studies",
 				"row": 3,
-				"prerequisites": ["Research"]
+				"prerequisites": [
+					"Research"
+				]
 			},
 			{
 				"name": "Supplies",
 				"row": 4,
-				"prerequisites": ["Expansion"]
+				"prerequisites": [
+					"Expansion"
+				]
 			},
 			{
 				"name": "Trade",
 				"row": 6,
-				"prerequisites": ["Expansion"]
+				"prerequisites": [
+					"Expansion"
+				]
 			},
 			{
 				"name": "Ranged Trooper",
 				"row": 7,
-				"prerequisites": ["Military"]
+				"prerequisites": [
+					"Military"
+				]
 			},
 			{
 				"name": "Mounted Trooper",
 				"row": 9,
-				"prerequisites": ["Military"]
+				"prerequisites": [
+					"Military"
+				]
 			}
 		]
 	},
@@ -91,18 +117,29 @@
 			{
 				"name": "Processing",
 				"row": 2,
-				"prerequisites": ["Organization","Studies"]
+				"prerequisites": [
+					"Organization",
+					"Studies"
+				]
 			},
 			{
 				"name": "Power Cores",
 				"row": 5,
-				"uniques": ["Enables [Embarked] units to enter ocean tiles"],
-				"prerequisites": ["Supplies","Trade"]
+				"uniques": [
+					"Enables [Embarked] units to enter ocean tiles"
+				],
+				"prerequisites": [
+					"Supplies",
+					"Trade"
+				]
 			},
 			{
 				"name": "Battle Training",
 				"row": 8,
-				"prerequisites": ["Ranged Trooper","Mounted Trooper"]
+				"prerequisites": [
+					"Ranged Trooper",
+					"Mounted Trooper"
+				]
 			}
 		]
 	},
@@ -116,37 +153,53 @@
 			{
 				"name": "Ore",
 				"row": 1,
-				"prerequisites": ["Processing"]
+				"prerequisites": [
+					"Processing"
+				]
 			},
 			{
 				"name": "Nova",
 				"row": 3,
-				"prerequisites": ["Processing"]
+				"prerequisites": [
+					"Processing"
+				]
 			},
 			{
 				"name": "Outposts",
 				"row": 4,
-				"prerequisites": ["Power Cores","Processing"]
+				"prerequisites": [
+					"Power Cores",
+					"Processing"
+				]
 			},
 			{
 				"name": "Roads",
 				"row": 5,
-				"prerequisites": ["Power Cores"]
+				"prerequisites": [
+					"Power Cores"
+				]
 			},
 			{
 				"name": "Defensive Buildings",
 				"row": 6,
-				"prerequisites": ["Power Cores","Battle Training"]
+				"prerequisites": [
+					"Power Cores",
+					"Battle Training"
+				]
 			},
 			{
 				"name": "Mechs",
 				"row": 7,
-				"prerequisites": ["Battle Training"]
+				"prerequisites": [
+					"Battle Training"
+				]
 			},
 			{
 				"name": "Tacticians",
 				"row": 9,
-				"prerequisites": ["Battle Training"]
+				"prerequisites": [
+					"Battle Training"
+				]
 			}
 		]
 	},
@@ -160,17 +213,27 @@
 			{
 				"name": "Specialism",
 				"row": 2,
-				"prerequisites": ["Ore","Nova"]
+				"prerequisites": [
+					"Ore",
+					"Nova"
+				]
 			},
 			{
 				"name": "Advanced Energy",
 				"row": 5,
-				"prerequisites": ["Outposts","Roads","Defensive Buildings"]
+				"prerequisites": [
+					"Outposts",
+					"Roads",
+					"Defensive Buildings"
+				]
 			},
 			{
 				"name": "Advanced Military",
 				"row": 8,
-				"prerequisites": ["Mechs","Tacticians"]
+				"prerequisites": [
+					"Mechs",
+					"Tacticians"
+				]
 			}
 		]
 	},
@@ -184,38 +247,56 @@
 			{
 				"name": "Joint Development",
 				"row": 1,
-				"prerequisites": ["Specialism"],
-				"uniques": ["Enables adjacency bonuses on Great Improvement"]
+				"prerequisites": [
+					"Specialism"
+				],
+				"uniques": [
+					"Enables adjacency bonuses on Great Improvement"
+				]
 			},
 			{
 				"name": "Factories",
 				"row": 3,
-				"prerequisites": ["Specialism"]
+				"prerequisites": [
+					"Specialism"
+				]
 			},
 			{
 				"name": "Temples",
 				"row": 4,
-				"prerequisites": ["Advanced Energy","Specialism"]
+				"prerequisites": [
+					"Advanced Energy",
+					"Specialism"
+				]
 			},
 			{
 				"name": "Railroads",
 				"row": 5,
-				"prerequisites": ["Advanced Energy"]
+				"prerequisites": [
+					"Advanced Energy"
+				]
 			},
 			{
 				"name": "Energy Shields",
 				"row": 6,
-				"prerequisites": ["Advanced Energy","Advanced Military"]
+				"prerequisites": [
+					"Advanced Energy",
+					"Advanced Military"
+				]
 			},
 			{
 				"name": "Heavy Assault",
 				"row": 7,
-				"prerequisites": ["Advanced Military"]
+				"prerequisites": [
+					"Advanced Military"
+				]
 			},
 			{
 				"name": "Spaceports",
 				"row": 9,
-				"prerequisites": ["Advanced Military"]
+				"prerequisites": [
+					"Advanced Military"
+				]
 			}
 		]
 	},
@@ -229,17 +310,27 @@
 			{
 				"name": "Optimization",
 				"row": 2,
-				"prerequisites": ["Joint Development","Factories"]
+				"prerequisites": [
+					"Joint Development",
+					"Factories"
+				]
 			},
 			{
 				"name": "Fortress",
 				"row": 5,
-				"prerequisites": ["Temples","Railroads","Energy Shields"]
+				"prerequisites": [
+					"Temples",
+					"Railroads",
+					"Energy Shields"
+				]
 			},
 			{
 				"name": "Repeaters",
 				"row": 8,
-				"prerequisites": ["Heavy Assault","Spaceports"]
+				"prerequisites": [
+					"Heavy Assault",
+					"Spaceports"
+				]
 			}
 		]
 	},
@@ -253,37 +344,53 @@
 			{
 				"name": "Scanning",
 				"row": 1,
-				"prerequisites": ["Optimization"]
+				"prerequisites": [
+					"Optimization"
+				]
 			},
 			{
 				"name": "Galactic Trade",
 				"row": 3,
-				"prerequisites": ["Optimization"]
+				"prerequisites": [
+					"Optimization"
+				]
 			},
 			{
 				"name": "The Force",
 				"row": 4,
-				"prerequisites": ["Fortress","Optimization"]
+				"prerequisites": [
+					"Fortress",
+					"Optimization"
+				]
 			},
 			{
 				"name": "Planned Development",
 				"row": 5,
-				"prerequisites": ["Fortress"]
+				"prerequisites": [
+					"Fortress"
+				]
 			},
 			{
 				"name": "Superconductors",
 				"row": 6,
-				"prerequisites": ["Fortress","Repeaters"]
+				"prerequisites": [
+					"Fortress",
+					"Repeaters"
+				]
 			},
 			{
 				"name": "Military Fleet",
 				"row": 7,
-				"prerequisites": ["Repeaters"]
+				"prerequisites": [
+					"Repeaters"
+				]
 			},
 			{
 				"name": "Orbital Strikes",
 				"row": 9,
-				"prerequisites": ["Repeaters"]
+				"prerequisites": [
+					"Repeaters"
+				]
 			}
 		]
 	},
@@ -297,7 +404,16 @@
 			{
 				"name": "Heroes",
 				"row": 5,
-				"prerequisites": ["Scanning","Galactic Trade","The Force","Planned Development","Planned Development","Superconductors","Military Fleet","Orbital Strikes"]
+				"prerequisites": [
+					"Scanning",
+					"Galactic Trade",
+					"The Force",
+					"Planned Development",
+					"Planned Development",
+					"Superconductors",
+					"Military Fleet",
+					"Orbital Strikes"
+				]
 			}
 		]
 	},
@@ -311,8 +427,12 @@
 			{
 				"name": "Future Tech",
 				"row": 5,
-				"prerequisites": ["Heroes"],
-				"uniques": ["Can be continually researched"]
+				"prerequisites": [
+					"Heroes"
+				],
+				"uniques": [
+					"Can be continually researched"
+				]
 			}
 		]
 	}

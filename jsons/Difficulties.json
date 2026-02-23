@@ -20,9 +20,13 @@
 		"aiBuildingMaintenanceModifier": 1,
 		"aiUnitMaintenanceModifier": 1,
 		"aiUnitSupplyModifier": 1.2,
-		"aiFreeTechs": ["AI Mechanics"],
-		"aiMajorCivBonusStartingUnits": ["Worker"],
-		"aiCityStateBonusStartingUnits": [],	
+		"aiFreeTechs": [
+			"AI Mechanics"
+		],
+		"aiMajorCivBonusStartingUnits": [
+			"Worker"
+		],
+		"aiCityStateBonusStartingUnits": [],
 		"aiUnhappinessModifier": 1,
 		"aisExchangeTechs": false,
 		"turnBarbariansCanEnterPlayerTiles": 0,
@@ -49,9 +53,13 @@
 		"aiBuildingMaintenanceModifier": 1,
 		"aiUnitMaintenanceModifier": 1,
 		"aiUnitSupplyModifier": 1.4,
-		"aiFreeTechs": ["AI Mechanics"],
-		"aiMajorCivBonusStartingUnits": ["Worker"],
-		"aiCityStateBonusStartingUnits": [],	
+		"aiFreeTechs": [
+			"AI Mechanics"
+		],
+		"aiMajorCivBonusStartingUnits": [
+			"Worker"
+		],
+		"aiCityStateBonusStartingUnits": [],
 		"aiUnhappinessModifier": 0.8,
 		"aisExchangeTechs": false,
 		"turnBarbariansCanEnterPlayerTiles": 0,
@@ -59,7 +67,7 @@
 	},
 	{
 		"name": "Emperor",
-	   "baseHappiness": 8,
+		"baseHappiness": 8,
 		"extraHappinessPerLuxury": 0,
 		"researchCostModifier": 1,
 		"unitCostModifier": 1,
@@ -78,9 +86,13 @@
 		"aiBuildingMaintenanceModifier": 1,
 		"aiUnitMaintenanceModifier": 0.8,
 		"aiUnitSupplyModifier": 1.5,
-		"aiFreeTechs": ["AI Mechanics"],
-		"aiMajorCivBonusStartingUnits": ["Worker"],
-		"aiCityStateBonusStartingUnits": [],	
+		"aiFreeTechs": [
+			"AI Mechanics"
+		],
+		"aiMajorCivBonusStartingUnits": [
+			"Worker"
+		],
+		"aiCityStateBonusStartingUnits": [],
 		"aiUnhappinessModifier": 0.5,
 		"aisExchangeTechs": true,
 		"turnBarbariansCanEnterPlayerTiles": 0,
@@ -107,9 +119,13 @@
 		"aiBuildingMaintenanceModifier": 0,
 		"aiUnitMaintenanceModifier": 0,
 		"aiUnitSupplyModifier": 1.5,
-		"aiFreeTechs": ["AI Mechanics"],
-		"aiMajorCivBonusStartingUnits": ["Worker"],
-		"aiCityStateBonusStartingUnits": [],	
+		"aiFreeTechs": [
+			"AI Mechanics"
+		],
+		"aiMajorCivBonusStartingUnits": [
+			"Worker"
+		],
+		"aiCityStateBonusStartingUnits": [],
 		"aiUnhappinessModifier": 0,
 		"aisExchangeTechs": true,
 		"turnBarbariansCanEnterPlayerTiles": 0,
@@ -136,9 +152,14 @@
 		"aiBuildingMaintenanceModifier": 1,
 		"aiUnitMaintenanceModifier": 0,
 		"aiUnitSupplyModifier": 1.5,
-		"aiFreeTechs": ["AI Mechanics"],
-		"aiMajorCivBonusStartingUnits": ["Worker","Settler"],
-		"aiCityStateBonusStartingUnits": [],	
+		"aiFreeTechs": [
+			"AI Mechanics"
+		],
+		"aiMajorCivBonusStartingUnits": [
+			"Worker",
+			"Settler"
+		],
+		"aiCityStateBonusStartingUnits": [],
 		"aiUnhappinessModifier": 0,
 		"aisExchangeTechs": true,
 		"turnBarbariansCanEnterPlayerTiles": 0,

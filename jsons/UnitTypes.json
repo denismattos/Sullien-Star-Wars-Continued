@@ -2,71 +2,105 @@
     {
         "name": "Civilian",
         "movementType": "Land",
-		"uniques": ["Infantry"]
+        "uniques": [
+            "Infantry"
+        ]
     },
-	{
+    {
         "name": "Recon",
         "movementType": "Land",
-		"uniques": ["Infantry"]
+        "uniques": [
+            "Infantry"
+        ]
     },
-	{
+    {
         "name": "Battler",
         "movementType": "Land",
-		"uniques": ["Infantry"]
+        "uniques": [
+            "Infantry"
+        ]
     },
-	{
+    {
         "name": "Ranged Battler",
         "movementType": "Land",
-		"uniques": ["Infantry"]
+        "uniques": [
+            "Infantry"
+        ]
     },
-	{
+    {
         "name": "Mounted",
         "movementType": "Land",
-		"uniques": ["Infantry"]
+        "uniques": [
+            "Infantry"
+        ]
     },
-	{
+    {
         "name": "Jedi",
         "movementType": "Land",
-		"uniques": ["Force","Unable to capture cities"]
+        "uniques": [
+            "Force",
+            "Unable to capture cities"
+        ]
     },
-	{
+    {
         "name": "Siege",
         "movementType": "Land",
-		"uniques": ["Armor","Ranged attacks may be performed over obstacles"]
+        "uniques": [
+            "Armor",
+            "Ranged attacks may be performed over obstacles"
+        ]
     },
-	{
+    {
         "name": "Tactician",
         "movementType": "Land",
-		"uniques": ["Infantry"]
+        "uniques": [
+            "Infantry"
+        ]
     },
     {
         "name": "Mech",
         "movementType": "Land",
-		"uniques": ["Armor"]
+        "uniques": [
+            "Armor"
+        ]
     },
-	{
+    {
         "name": "Fighter",
         "movementType": "Air",
-        "uniques": ["Aircraft"]
+        "uniques": [
+            "Aircraft"
+        ]
     },
-	{
+    {
         "name": "Bomber",
         "movementType": "Air",
-        "uniques": ["Aircraft"]
+        "uniques": [
+            "Aircraft"
+        ]
     },
-	{
+    {
         "name": "Interceptor",
         "movementType": "Air",
-        "uniques": ["Aircraft"]
+        "uniques": [
+            "Aircraft"
+        ]
     },
-	{
+    {
         "name": "Starship",
         "movementType": "Land",
-        "uniques": ["Special","Ignores terrain cost","Can pass through impassable tiles"]
+        "uniques": [
+            "Special",
+            "Ignores terrain cost",
+            "Can pass through impassable tiles"
+        ]
     },
-	{
+    {
         "name": "Orbital Strike",
         "movementType": "Air",
-        "uniques": ["Special","Self-destructs when attacking","Cannot be intercepted"]
+        "uniques": [
+            "Special",
+            "Self-destructs when attacking",
+            "Cannot be intercepted"
+        ]
     }
 ]
